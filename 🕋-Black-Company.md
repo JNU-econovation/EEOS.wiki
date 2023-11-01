@@ -1,1 +1,5 @@
-[AOS](https://github.com/JNU-econovation/black-company/wiki/%E2%98%81%EF%B8%8F-AOS)
+[PM](https://github.com/JNU-econovation/black-company/wiki/PM)
+[AI](https://github.com/JNU-econovation/black-company/wiki/AI)
+[FE](https://github.com/JNU-econovation/black-company/wiki/FE)
+[BE](https://github.com/JNU-econovation/black-company/wiki/BE)
+[AOS](https://github.com/JNU-econovation/black-company/wiki/Android)
